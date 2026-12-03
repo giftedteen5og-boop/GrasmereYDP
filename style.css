@@ -123,7 +123,7 @@ img {
    ========================================= */
 .site-header {
     background-color: #faf8f5;
-    padding: 20px 0;
+    padding: 15px 0; /* Reduced padding to fit logo */
     border-bottom: 1px solid #e5e0d5;
     position: sticky;
     top: 0;
@@ -136,11 +136,17 @@ img {
     align-items: center;
 }
 
+/* UPDATED LOGO STYLES */
 .logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #2d4a22;
+    display: flex;
+    align-items: center;
     text-decoration: none;
+}
+
+.logo img {
+    height: 70px; /* Adjust this number if you want the logo bigger or smaller */
+    width: auto;
+    display: block;
 }
 
 .main-nav a {
@@ -522,5 +528,8 @@ img {
     }
     .section-title {
         font-size: 2rem;
+    }
+    .logo img {
+        height: 50px; /* Smaller logo on mobile */
     }
 }
