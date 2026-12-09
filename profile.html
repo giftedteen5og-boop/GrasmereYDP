@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Grasmere Community Profile</title>
+    <title>GRASMERE YOUTH DEVELOPMENT PROGRAM</title>
     
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -28,33 +29,43 @@
             position: relative;
         }
         
+        /* Logo Styling */
+        .pdf-logo {
+            display: block;
+            margin: 0 auto 20px auto;
+            width: 120px; /* Size for inner pages */
+            height: auto;
+        }
+        .cover-logo {
+            width: 250px; /* Bigger size for cover */
+            margin-bottom: 30px;
+        }
+
         /* Cover Page Styles */
         .cover {
-            background-color: #2d4a22 !important; /* Matches your website's theme */
+            background-color: #2d4a22 !important; /* Matches website theme */
             color: white;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            /* Print specific fixes for the cover */
             -webkit-print-color-adjust: exact; 
             print-color-adjust: exact; 
         }
         .cover h1 {
-            font-size: 3.5em;
-            margin-bottom: 10px;
+            font-size: 2.8em;
+            margin-bottom: 5px;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 1px;
+            line-height: 1.2;
         }
         .cover h2 {
             color: white; 
             border: none; 
             font-weight: normal;
-        }
-        .cover p {
-            font-size: 1.2em;
-            max-width: 80%;
+            font-size: 1.5em;
+            margin-top: 10px;
         }
         
         /* Content Page Styles */
@@ -62,60 +73,73 @@
             color: #2d4a22;
             border-bottom: 2px solid #2d4a22;
             padding-bottom: 10px;
-            margin-top: 40px;
+            margin-top: 30px;
+            font-size: 1.6em;
         }
         h3 {
-            color: #444;
+            color: #2d4a22;
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+        p {
+            margin-bottom: 15px;
         }
         ul {
             padding-left: 20px;
+            margin-bottom: 20px;
         }
         li {
             margin-bottom: 10px;
         }
+        
+        /* Stats Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f0ece1;
+            color: #2d4a22;
+            font-weight: 600;
+        }
+
+        /* Highlight Box */
         .highlight-box {
-            background-color: #faf8f5; /* Earthy background */
+            background-color: #faf8f5; 
             border-left: 5px solid #2d4a22;
             padding: 20px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
-        .stats-row {
-            display: flex;
-            justify-content: space-between;
-            margin: 30px 0;
-        }
-        .stat {
-            text-align: center;
-            background: #2d4a22;
-            color: white;
-            padding: 20px;
-            border-radius: 8px;
-            width: 30%;
-            -webkit-print-color-adjust: exact; 
-            print-color-adjust: exact; 
-        }
-        .stat h4 {
-            font-size: 2em;
-            margin: 0;
-            color: white;
-        }
-        .stat p {
-            margin: 5px 0 0 0;
-            font-size: 0.9em;
-        }
+        
+        /* Contact Info */
         .contact-info {
-            margin-top: 50px;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f0ece1;
+            border-radius: 8px;
             text-align: center;
-            border-top: 1px solid #ccc;
-            padding-top: 20px;
+        }
+        .contact-info h3 {
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+        .contact-info p {
+            margin-bottom: 8px;
+            font-size: 1.1em;
         }
         
-        /* Print formatting - hides screen margins */
+        /* Print formatting */
         @media print {
             body { 
                 -webkit-print-color-adjust: exact; 
-                print-color-adjust: exact; /* Fixed the warning here */
+                print-color-adjust: exact;
                 background-color: white;
             }
             .page { 
@@ -129,89 +153,115 @@
 
     <!-- COVER PAGE -->
     <div class="page cover">
-        <h1>Grasmere</h1>
+        <!-- Cover Logo -->
+        <img src="images/logo.png" alt="Grasmere YDP Logo" class="pdf-logo cover-logo">
+        
+        <h1>GRASMERE YOUTH<br>DEVELOPMENT PROGRAM</h1>
         <h2>Community Development Initiative</h2>
-        <p>Community Profile & Partnership Proposal</p>
-        <div style="margin-top: 60px;">
-            <p><strong>Prepared by:</strong> Gift Moopelwa (Founder & Coordinator)</p>
-            <p><strong>Contact:</strong> 069 211 8336 | giftmoopelwa5@gmail.com</p>
-        </div>
     </div>
 
-    <!-- PAGE 2: EXECUTIVE SUMMARY -->
+    <!-- PAGE 2: OVERVIEW -->
     <div class="page">
-        <h2 style="margin-top: 0;">1. Executive Summary</h2>
-        <p>Grasmere is a resilient community of approximately <strong>300,000 people</strong> located in Regions 07, 06, and 05 of the Johannesburg district, South Africa. Despite facing significant socio-economic challenges, our community possesses immense untapped potential.</p>
-        <p>This profile serves as an invitation to NGOs, youth development programs, and government departments to partner with us in bringing sustainable development to our area. We are organized, transparent, and ready to collaborate.</p>
+        <img src="images/logo.png" alt="Grasmere YDP Logo" class="pdf-logo">
+        
+        <h1 style="color: #2d4a22; margin-bottom: 5px;">Grasmere Community Profile</h1>
+        <p style="font-weight: 600; color: #555;">Grasmere Community Development Initiative</p>
+        
+        <p><strong>Prepared by:</strong> Gift Moopelwa, Founder & Coordinator<br>
+        <strong>Contact:</strong> 061 649 3425 / giftmoopelwa5@gmail.com<br>
+        <strong>Location:</strong> Grasmere, Johannesburg, South Africa<br>
+        <strong>Website:</strong> https://grasmereydp.vercel.app/</p>
+
+        <h2>1. Community Overview</h2>
+        <p>Grasmere is a resilient community of approximately 300,000 people located in Regions 07, 06 and 05 of the Johannesburg district, South Africa. It is a community of hardworking families and talented young people with a strong sense of unity. Despite significant socio-economic challenges, Grasmere possesses immense untapped potential.</p>
+        <p>For too long, the community has been left out of development programmes. The Grasmere Community Development Initiative exists to connect Grasmere with the resources, programmes and partnerships it needs to thrive, ensuring a brighter future for its youth and families.</p>
         
         <div class="highlight-box">
-            <h3 style="margin-top: 0;">Our Mission</h3>
-            <p style="margin-bottom: 0;">To connect Grasmere with the resources, programs, and partnerships it needs to thrive, ensuring a brighter future for our youth and families.</p>
+            <h3 style="margin-top: 0;">Mission</h3>
+            <p style="margin-bottom: 0;">To connect Grasmere with the resources, programmes and partnerships it needs to thrive, ensuring a brighter future for our youth and families.</p>
         </div>
     </div>
 
-    <!-- PAGE 3: THE NEED -->
+    <!-- PAGE 3: STATS & NEED -->
     <div class="page">
-        <h2 style="margin-top: 0;">2. Who We Are & The Need</h2>
-        <p>We are a community of hardworking families and talented young people with a strong sense of unity. However, for too long, Grasmere has been left out of development programs.</p>
-        <p>Currently, there are <strong>zero active NGOs or youth development programs</strong> operating in the area.</p>
+        <img src="images/logo.png" alt="Grasmere YDP Logo" class="pdf-logo">
+        
+        <h2 style="margin-top: 0;">2. Key Community Statistics</h2>
+        <table>
+            <tr>
+                <th>Indicator</th>
+                <th>Figure</th>
+            </tr>
+            <tr>
+                <td>Community members</td>
+                <td>Approximately 300,000</td>
+            </tr>
+            <tr>
+                <td>Young people without access to programmes</td>
+                <td>6,000</td>
+            </tr>
+            <tr>
+                <td>Active dedicated youth-development NGOs / structured youth programmes at scale</td>
+                <td>0</td>
+            </tr>
+        </table>
 
-        <div class="stats-row">
-            <div class="stat">
-                <h4>300k</h4>
-                <p>Community Members</p>
-            </div>
-            <div class="stat">
-                <h4>6,000</h4>
-                <p>Youth without programs</p>
-            </div>
-            <div class="stat">
-                <h4>0</h4>
-                <p>Active NGOs</p>
-            </div>
-        </div>
+        <p><strong>Important framing:</strong> While some faith-based and community services may exist in the area, there is currently no dedicated youth-development NGO or structured youth programme operating at scale in Grasmere. The 6,000 young people in the community do not have access to the kind of programmatic support that other areas receive.</p>
 
-        <h3>The Impact:</h3>
+        <h2>3. Who We Are and the Need</h2>
+        <p>Grasmere is home to hardworking families and talented young people. The community has a strong sense of unity and a readiness to participate in development efforts. However, it has been excluded from development programmes for too long.</p>
+    </div>
+
+    <!-- PAGE 4: IMPACT & PARTNERSHIPS -->
+    <div class="page">
+        <img src="images/logo.png" alt="Grasmere YDP Logo" class="pdf-logo">
+        
+        <h3 style="margin-top: 0;">The impact of this exclusion</h3>
         <ul>
-            <li>Young people lack access to skills training, mentorship, and opportunities.</li>
+            <li>Young people lack access to skills training, mentorship and opportunities.</li>
             <li>Basic services and infrastructure are severely limited.</li>
             <li>Families struggle without the support systems that other communities receive.</li>
+            <li>There is limited access to health and social services, especially for vulnerable groups.</li>
+            <li>Economic opportunities are scarce, with little support for small businesses, agriculture and job training.</li>
         </ul>
+        <p>The need is clear, but so is the opportunity. Residents are eager to participate, and the community is organised and ready to collaborate with partners.</p>
+
+        <h2>4. Partnership Areas</h2>
+        <p>Grasmere invites NGOs, youth development programmes, government departments, funders and private-sector partners to collaborate in four key areas:</p>
+        
+        <h3>4.1 Youth Development</h3>
+        <p>Implementing skills training, mentorship, sports and educational programmes for young people.</p>
+        
+        <h3>4.2 Community Infrastructure</h3>
+        <p>Improving access to water, sanitation, roads and community centres.</p>
+        
+        <h3>4.3 Health and Social Services</h3>
+        <p>Establishing clinics, awareness programmes and support for vulnerable groups.</p>
     </div>
 
-    <!-- PAGE 4: HOW PARTNERS CAN HELP -->
+    <!-- PAGE 5: WHY PARTNER & CONTACT -->
     <div class="page">
-        <h2 style="margin-top: 0;">3. How Partners Can Help</h2>
-        <p>We invite organizations to partner with us in the following key areas:</p>
+        <img src="images/logo.png" alt="Grasmere YDP Logo" class="pdf-logo">
         
+        <h3 style="margin-top: 0;">4.4 Economic Opportunities</h3>
+        <p>Supporting small businesses, agriculture and job-training initiatives.</p>
+
+        <h2>5. Why Partner With Grasmere?</h2>
         <ul>
-            <li><strong>Youth Development:</strong> Implementing skills training, mentorship, sports, and educational programs.</li>
-            <li><strong>Community Infrastructure:</strong> Improving access to water, sanitation, roads, and community centers.</li>
-            <li><strong>Health & Social Services:</strong> Establishing clinics, awareness programs, and support for vulnerable groups.</li>
-            <li><strong>Economic Opportunities:</strong> Supporting small businesses, agriculture, and job training initiatives.</li>
+            <li><strong>We are organised:</strong> A dedicated coordinator is ready to liaise with partner organisations.</li>
+            <li><strong>We document everything:</strong> Partner work will be publicly showcased on the initiative's website, highlighting the partner organisation's impact.</li>
+            <li><strong>We are transparent:</strong> Progress is shared openly with partners and the community.</li>
+            <li><strong>We are committed:</strong> The initiative seeks long-term, lasting relationships, not one-time handouts.</li>
+            <li><strong>We are eager:</strong> Residents are ready to participate in and support incoming programmes.</li>
         </ul>
 
-        <h2 style="margin-top: 30px;">4. Why Partner With Us?</h2>
-        <ul>
-            <li><strong>We are Organized:</strong> We have a dedicated coordinator ready to liaise with your organization.</li>
-            <li><strong>We Document Everything:</strong> Your work will be publicly showcased on our website, highlighting your organization's impact.</li>
-            <li><strong>We are Transparent:</strong> We share progress openly with partners and the community.</li>
-            <li><strong>We are Committed:</strong> We are seeking long-term, lasting relationships, not one-time handouts.</li>
-            <li><strong>We are Eager:</strong> Residents are ready to participate and support incoming programs.</li>
-        </ul>
-    </div>
-
-    <!-- PAGE 5: CONTACT -->
-    <div class="page">
-        <h2 style="margin-top: 0;">5. Contact Us</h2>
-        <p>Be the change in Grasmere. Contact us today to discuss how we can work together to build a brighter future.</p>
-        
         <div class="contact-info">
-            <h3>Gift Moopelwa</h3>
-            <p style="color: #666; text-transform: uppercase; font-weight: 600; font-size: 0.9em; letter-spacing: 1px;">Founder & Coordinator</p>
-            <p><strong>Phone/WhatsApp:</strong> 069 211 8336</p>
+            <h3>6. Contact</h3>
+            <p><strong>Gift Moopelwa</strong><br>Founder & Coordinator</p>
+            <p><strong>Phone/WhatsApp:</strong> +27 61 649 3425</p>
             <p><strong>Email:</strong> giftmoopelwa5@gmail.com</p>
             <p><strong>Location:</strong> Grasmere, Johannesburg, South Africa</p>
+            <p><strong>Website:</strong> https://grasmereydp.vercel.app/</p>
         </div>
     </div>
 
