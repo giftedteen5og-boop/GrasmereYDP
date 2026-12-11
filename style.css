@@ -169,9 +169,8 @@ img {
 .main-nav .btn:hover {
     color: #fff;
 }
-
 /* =========================================
-   HERO SECTION
+   HERO SECTION (Updated with Image Animation)
    ========================================= */
 .hero {
     padding: 100px 0;
@@ -201,12 +200,45 @@ img {
 .hero-buttons {
     display: flex;
     gap: 15px;
-    flex-wrap: wrap; /* Allows the PDF button to drop down on smaller screens */
+    flex-wrap: wrap;
 }
 
-.hero-image img {
+/* --- IMAGE ANIMATION STYLES --- */
+.hero-image {
+    display: grid;
+    position: relative;
+    width: 100%;
     border-radius: 20px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.hero-img {
+    grid-area: 1 / 1; /* Stacks both images on top of each other */
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Keyframes for the fading effect */
+@keyframes fadeImg1 {
+    0%, 45% { opacity: 1; }
+    55%, 100% { opacity: 0; }
+}
+
+@keyframes fadeImg2 {
+    0%, 45% { opacity: 0; }
+    55%, 100% { opacity: 1; }
+}
+
+/* Apply the animation (8 seconds total loop) */
+.hero-img-1 {
+    animation: fadeImg1 8s infinite ease-in-out;
+}
+
+.hero-img-2 {
+    animation: fadeImg2 8s infinite ease-in-out;
 }
 
 /* =========================================
@@ -531,5 +563,45 @@ img {
     }
     .logo img {
         height: 50px; /* Smaller logo on mobile */
+    }
+}
+/* =========================================
+   YOUTH SERVICES SECTION
+   ========================================= */
+.youth-services-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+    background-color: #f0ece1;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.youth-services-text h3 {
+    color: #2d4a22;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.youth-services-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.youth-services-image img:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 900px) {
+    .youth-services-container {
+        grid-template-columns: 1fr;
     }
 }
